@@ -1,0 +1,23 @@
+{
+  "skill_name": "finops-resource-allocation-advisor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to deploy a VM costing INR 6000 per month in West India for QA. Which Azure subscription should I use?",
+      "expected_output": "Recommends one best subscription with budget fit, utilization summary, risk level, and optimization suggestion.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Deploy 1 VM with Standard_D2s_v3 for dev workload. I do not have estimated cost. Suggest the best subscription and fallback options.",
+      "expected_output": "Includes estimated monthly cost, recommended subscription, budget-fit reasoning, and alternatives.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Need to deploy a new App Service Plan for production, performance priority high. Choose subscription with lowest overrun risk and call out anomalies.",
+      "expected_output": "Prioritizes risk-aware recommendation, highlights anomaly concerns, and gives clear decision-focused output.",
+      "files": []
+    }
+  ]
+}
